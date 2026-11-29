@@ -3,7 +3,7 @@
     "provider": "Google Drive",
     "rootFolderId": "1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
     "rootUrl": "https://drive.google.com/drive/folders/1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
-    "syncedAt": "2026-11-28T19:21:03.377Z",
+    "syncedAt": "2026-11-29T00:57:35.166Z",
     "note": "Gerado automaticamente pelo sync do catalogo."
   },
   "priceRules": [
@@ -6648,26 +6648,6 @@
       "folderPath": "CAMISAS PREMIUM  / PREMIUM P",
       "createdTime": "2026-10-13T10:11:20.496Z",
       "modifiedTime": "2026-10-13T10:11:20.505Z"
-    },
-    {
-      "id": "camisa-premium-premium-p-cinza-1bvqujr0yfdy20zxzpj-3xkqcu8pbkkn2",
-      "title": "Camisa premium",
-      "category": "Camisa premium",
-      "brand": "Premium",
-      "size": "P",
-      "color": "Cinza",
-      "colorSource": "imagem",
-      "price": 79.9,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1BVQujr0YFdY20ZxzpJ_3XkqCu8PBkkN2",
-      "fileName": "IMG-20261013-WA0018.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1BVQujr0YFdY20ZxzpJ_3XkqCu8PBkkN2/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1BVQujr0YFdY20ZxzpJ_3XkqCu8PBkkN2&sz=w900",
-      "folderName": "CAMISAS PREMIUM ",
-      "folderPath": "CAMISAS PREMIUM  / PREMIUM P",
-      "createdTime": "2026-10-13T10:11:20.441Z",
-      "modifiedTime": "2026-10-13T10:11:20.450Z"
     },
     {
       "id": "camisa-premium-premium-p-cinza-1vyup6n7w0wjb7rwyfyp3ntoa29-sfgyf",
