@@ -3,7 +3,7 @@
     "provider": "Google Drive",
     "rootFolderId": "1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
     "rootUrl": "https://drive.google.com/drive/folders/1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
-    "syncedAt": "2026-11-29T00:57:35.166Z",
+    "syncedAt": "2026-11-29T08:15:08.618Z",
     "note": "Gerado automaticamente pelo sync do catalogo."
   },
   "priceRules": [
@@ -8650,13 +8650,13 @@
       "modifiedTime": "2026-07-21T23:31:48.315Z"
     },
     {
-      "id": "short-bermuda-a-identificar-38-preto-1rddx0zldkx3jxifvepwn67fr3pupyhhr",
+      "id": "short-bermuda-a-identificar-38-cor-a-identificar-1rddx0zldkx3jxifvepwn67fr3pupyhhr",
       "title": "Short / Bermuda",
       "category": "Short / Bermuda",
       "brand": "A identificar",
       "size": "38",
-      "color": "Preto",
-      "colorSource": "imagem",
+      "color": "Cor a identificar",
+      "colorSource": "indefinida",
       "price": 99.9,
       "status": "available",
       "confidence": "path",
