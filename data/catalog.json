@@ -3,7 +3,7 @@
     "provider": "Google Drive",
     "rootFolderId": "1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
     "rootUrl": "https://drive.google.com/drive/folders/1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
-    "syncedAt": "2026-11-30T05:14:51.417Z",
+    "syncedAt": "2026-11-30T17:51:18.568Z",
     "note": "Gerado automaticamente pelo sync do catalogo."
   },
   "priceRules": [
@@ -2408,26 +2408,6 @@
       "folderPath": "CAMISAS POLO  / POLO GG",
       "createdTime": "2026-11-24T10:02:42.448Z",
       "modifiedTime": "2026-11-24T10:02:42.458Z"
-    },
-    {
-      "id": "camisa-polo-a-identificar-gg-cinza-1nzrhhfh5updczgskhd1jaes4bijthkdj",
-      "title": "Camisa polo",
-      "category": "Camisa polo",
-      "brand": "A identificar",
-      "size": "GG",
-      "color": "Cinza",
-      "colorSource": "imagem",
-      "price": 99.9,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1nZrHHfH5UpdCzgskhd1jAEs4biJtHkdJ",
-      "fileName": "IMG-20261124-WA0003.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1nZrHHfH5UpdCzgskhd1jAEs4biJtHkdJ/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1nZrHHfH5UpdCzgskhd1jAEs4biJtHkdJ&sz=w900",
-      "folderName": "CAMISAS POLO ",
-      "folderPath": "CAMISAS POLO  / POLO GG",
-      "createdTime": "2026-11-24T10:02:42.386Z",
-      "modifiedTime": "2026-11-24T10:02:42.395Z"
     },
     {
       "id": "camisa-polo-a-identificar-gg-preto-1v6gwkg9iuxcyonjhrd4ke4sfwesrt3jo",
@@ -5490,26 +5470,6 @@
       "modifiedTime": "2026-10-20T02:22:44.568Z"
     },
     {
-      "id": "camisa-polo-a-identificar-m-cinza-1whkxpcg1zvulwucgwpxuctaid2clbriz",
-      "title": "Camisa polo",
-      "category": "Camisa polo",
-      "brand": "A identificar",
-      "size": "M",
-      "color": "Cinza",
-      "colorSource": "imagem",
-      "price": 99.9,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1WHKXPCg1ZvuLWUcgwpxuCtAid2clBrIZ",
-      "fileName": "IMG-20260929-WA0103.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1WHKXPCg1ZvuLWUcgwpxuCtAid2clBrIZ/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1WHKXPCg1ZvuLWUcgwpxuCtAid2clBrIZ&sz=w900",
-      "folderName": "CAMISAS POLO ",
-      "folderPath": "CAMISAS POLO  / POLO M",
-      "createdTime": "2026-10-20T02:22:44.536Z",
-      "modifiedTime": "2026-10-20T02:22:44.544Z"
-    },
-    {
       "id": "camisa-polo-a-identificar-g-preto-1a6tryctwrxjyo7voifzpvtfnbtumnwmy",
       "title": "Camisa polo",
       "category": "Camisa polo",
@@ -5608,26 +5568,6 @@
       "folderPath": "CAMISAS POLO  / POLO G",
       "createdTime": "2026-10-20T02:22:33.546Z",
       "modifiedTime": "2026-10-20T02:22:33.553Z"
-    },
-    {
-      "id": "camisa-polo-a-identificar-g-cinza-1hwvbujaiiqdvbfdlyf-bfy8qqv3kljsk",
-      "title": "Camisa polo",
-      "category": "Camisa polo",
-      "brand": "A identificar",
-      "size": "G",
-      "color": "Cinza",
-      "colorSource": "imagem",
-      "price": 99.9,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1hwvbUJAiIQDvBFdlYF_bfY8qQv3KLjSk",
-      "fileName": "IMG-20260929-WA0103.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1hwvbUJAiIQDvBFdlYF_bfY8qQv3KLjSk/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1hwvbUJAiIQDvBFdlYF_bfY8qQv3KLjSk&sz=w900",
-      "folderName": "CAMISAS POLO ",
-      "folderPath": "CAMISAS POLO  / POLO G",
-      "createdTime": "2026-10-20T02:22:33.524Z",
-      "modifiedTime": "2026-10-20T02:22:33.532Z"
     },
     {
       "id": "camisa-polo-a-identificar-gg-preto-1m7e8-drumigbjcuicz-94bvsi2kacace",
@@ -11908,26 +11848,6 @@
       "folderPath": "PERFUMES ORIGINAIS ",
       "createdTime": "2026-02-05T15:25:14.154Z",
       "modifiedTime": "2026-05-08T16:27:16.167Z"
-    },
-    {
-      "id": "camisa-premium-premium-m-cinza-1hclravydk-5gutib8gumhmiosdozqq8f",
-      "title": "Camisa premium",
-      "category": "Camisa premium",
-      "brand": "Premium",
-      "size": "M",
-      "color": "Cinza",
-      "colorSource": "imagem",
-      "price": 79.9,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1HcLraVydK_5guTiB8GUMHmIosdozQq8f",
-      "fileName": "20260130_172745.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1HcLraVydK_5guTiB8GUMHmIosdozQq8f/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1HcLraVydK_5guTiB8GUMHmIosdozQq8f&sz=w900",
-      "folderName": "CAMISAS PREMIUM ",
-      "folderPath": "CAMISAS PREMIUM  / PREMIUM M",
-      "createdTime": "2026-01-31T02:33:37.909Z",
-      "modifiedTime": "2026-01-31T02:33:37.920Z"
     },
     {
       "id": "camisa-premium-premium-m-cinza-1zfvhdcr8vqlxgemevjtbqjoqrdard1bj",
