@@ -3,7 +3,7 @@
     "provider": "Google Drive",
     "rootFolderId": "1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
     "rootUrl": "https://drive.google.com/drive/folders/1E6XqPMoxn-xq36Kf4wVkYW3JlupTyjIU",
-    "syncedAt": "2026-12-05T03:59:31.599Z",
+    "syncedAt": "2026-12-05T12:59:53.992Z",
     "note": "Gerado automaticamente pelo sync do catalogo."
   },
   "priceRules": [
@@ -330,26 +330,6 @@
       "modifiedTime": "2026-11-26T02:22:46.868Z"
     },
     {
-      "id": "short-bermuda-a-identificar-m-azul-1brwl-vml9rxf2schv5kip9-sk7zsoss9",
-      "title": "Short / Bermuda",
-      "category": "Short / Bermuda",
-      "brand": "A identificar",
-      "size": "M",
-      "color": "Azul",
-      "colorSource": "imagem",
-      "price": 85,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1BRwl-VML9rXf2ScHV5kiP9-sK7ZsOSS9",
-      "fileName": "IMG-20261125-WA0381.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1BRwl-VML9rXf2ScHV5kiP9-sK7ZsOSS9/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1BRwl-VML9rXf2ScHV5kiP9-sK7ZsOSS9&sz=w900",
-      "folderName": "SHORT DE SARJA",
-      "folderPath": "SHORT DE SARJA / SHORT M",
-      "createdTime": "2026-11-26T02:22:37.714Z",
-      "modifiedTime": "2026-11-26T02:22:37.724Z"
-    },
-    {
       "id": "short-bermuda-a-identificar-m-cinza-1vlifwtidvfuza-yaqw1ideuuxbkgezvv",
       "title": "Short / Bermuda",
       "category": "Short / Bermuda",
@@ -508,26 +488,6 @@
       "folderPath": "SHORT DE SARJA / SHORT G",
       "createdTime": "2026-11-26T02:22:28.354Z",
       "modifiedTime": "2026-11-26T02:22:28.363Z"
-    },
-    {
-      "id": "short-bermuda-a-identificar-g-azul-1-k-bswv8a-1ph2przyvmlwpba5hbmg51",
-      "title": "Short / Bermuda",
-      "category": "Short / Bermuda",
-      "brand": "A identificar",
-      "size": "G",
-      "color": "Azul",
-      "colorSource": "imagem",
-      "price": 85,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1-k-BSWv8a-1pH2przyVmLwPBA5hBMg51",
-      "fileName": "IMG-20261125-WA0381.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1-k-BSWv8a-1pH2przyVmLwPBA5hBMg51/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1-k-BSWv8a-1pH2przyVmLwPBA5hBMg51&sz=w900",
-      "folderName": "SHORT DE SARJA",
-      "folderPath": "SHORT DE SARJA / SHORT G",
-      "createdTime": "2026-11-26T02:22:28.319Z",
-      "modifiedTime": "2026-11-26T02:22:28.330Z"
     },
     {
       "id": "short-bermuda-a-identificar-g-bege-1pgigom83dqlj7p-5ga-3k-guhwxhu7js",
@@ -1388,26 +1348,6 @@
       "folderPath": "CALÇAS JEANS  / CALÇAS 48",
       "createdTime": "2026-11-25T21:11:28.619Z",
       "modifiedTime": "2026-11-25T21:11:28.640Z"
-    },
-    {
-      "id": "short-bermuda-a-identificar-g-bege-1qebpktivvnedzcrrjonaouddvo1hzrik",
-      "title": "Short / Bermuda",
-      "category": "Short / Bermuda",
-      "brand": "A identificar",
-      "size": "G",
-      "color": "Bege",
-      "colorSource": "imagem",
-      "price": 85,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1QEbpktIVvnedzcRRjOnAOUDdvO1hzrIK",
-      "fileName": "20261030_160109.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1QEbpktIVvnedzcRRjOnAOUDdvO1hzrIK/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1QEbpktIVvnedzcRRjOnAOUDdvO1hzrIK&sz=w900",
-      "folderName": "SHORT DE SARJA",
-      "folderPath": "SHORT DE SARJA / SHORT G",
-      "createdTime": "2026-11-25T14:48:26.132Z",
-      "modifiedTime": "2026-11-25T14:48:26.151Z"
     },
     {
       "id": "calca-jeans-a-identificar-48-preto-1ijvldl32y9jmahuchzqdadlrxzhbl-bx",
@@ -2848,26 +2788,6 @@
       "folderPath": "CAMISAS POLO  / POLO P",
       "createdTime": "2026-11-24T10:02:06.181Z",
       "modifiedTime": "2026-11-24T10:02:06.194Z"
-    },
-    {
-      "id": "camisa-polo-a-identificar-p-bege-1zfhrlmwsnazjkebfq3u7wtcjqvmhrcg1",
-      "title": "Camisa polo",
-      "category": "Camisa polo",
-      "brand": "A identificar",
-      "size": "P",
-      "color": "Bege",
-      "colorSource": "imagem",
-      "price": 99.9,
-      "status": "available",
-      "confidence": "path",
-      "driveFileId": "1zFhrlmwSnAzJkeBFQ3U7WTcjqvMHrCg1",
-      "fileName": "IMG-20261124-WA0011.jpg",
-      "driveUrl": "https://drive.google.com/file/d/1zFhrlmwSnAzJkeBFQ3U7WTcjqvMHrCg1/view?usp=drivesdk",
-      "image": "https://drive.google.com/thumbnail?id=1zFhrlmwSnAzJkeBFQ3U7WTcjqvMHrCg1&sz=w900",
-      "folderName": "CAMISAS POLO ",
-      "folderPath": "CAMISAS POLO  / POLO P",
-      "createdTime": "2026-11-24T10:02:06.158Z",
-      "modifiedTime": "2026-11-24T10:02:06.168Z"
     },
     {
       "id": "camisa-polo-a-identificar-p-cinza-1orkmj0iwbmqlekzc22kt3pzwzyl6zoxf",
